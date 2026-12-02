@@ -4,8 +4,8 @@
   "initialstate": "Opprett leiekontrakt",
   "states": [
     { "name": "Opprett leiekontrakt",   "buttons": ["Opprett kontrakt"] },
-    { "name": "Kontrakt opprettet",     "type": "success", "buttons": ["Lag PDF", "Opprett kontrakt", "Tilbakestill"] },
-    { "name": "Kontrakt-PDF laget",     "type": "success", "buttons": ["Endre dokument", "Opprett kontrakt", "Tilbakestill"] },
+    { "name": "Kontrakt opprettet",     "type": "success", "buttons": ["Lag PDF", "Tilbakestill"] },
+    { "name": "Kontrakt-PDF laget",     "type": "success", "buttons": ["Endre dokument", "Tilbakestill"] },
     { "name": "Utkast til redigering",  "buttons": ["Lag PDF", "Tilbakestill"] },
     { "name": "Mangler prisoversikt",   "type": "error", "buttons": ["Opprett kontrakt", "Tilbakestill"] },
     { "name": "FEIL - mangler innhold", "type": "error", "buttons": ["Opprett kontrakt", "Lag PDF", "Tilbakestill"] }
