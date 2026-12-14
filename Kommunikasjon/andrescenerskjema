@@ -14,6 +14,11 @@
             "buttons": ["Send igjen", "Tilbakestill"]
         },
         {
+            "name": "Skjema besvart",
+            "type": "success",
+            "buttons": ["Tilbakestill"]
+        },
+        {
             "name": "Feil ved sending",
             "type": "error",
             "buttons": ["Send igjen", "Tilbakestill"]
